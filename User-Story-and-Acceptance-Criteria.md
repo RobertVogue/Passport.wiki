@@ -1,1 +1,1 @@
-## [User Story and Acceptance Criteria](./user-story-and-acceptance-criteria)
+## User Story and Acceptance Criteria
