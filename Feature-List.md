@@ -8,7 +8,7 @@
 * Will still be able to view vacations without creating an account
 * Once a user is created they are able to create stamps, write reviews, and add to their wish list
 
-## 3. Stamps(vacation/locations)
+## 3. Stamps
 * Users can view all stamps(vacations/locations) (discover page)
 * Users can view specific vacations with details/filters
 * Users can create stamps(name/location, occupancy, category, user story, price($ $$ $$$), rating)
