@@ -17,20 +17,19 @@
 ## 4. Visit Status
 * Users can mark stamps as visited
 * Users can mark stamps as want to visit
-* Users can mark stamps as will not visit
+* Users can mark stamps currently visiting 
 * Users can filter by visit status
 
-
-## 4. Atlas
+## 5. Atlas
 * Users can view their stamps that they have visited or want to visit
 * Users can mark certain stamps as their favorites 
 
-## 5. Reviews
+## 6. Reviews
 * Users can write reviews on other's stamps.
 * Able to give a rating on the location if they have marked the location has visited
 
 
-## 6. Production README
+## 7. Production README
 * Brief explanation of what the app is and does
 * How to start a development environment
 * Technologies used
