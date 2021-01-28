@@ -12,8 +12,14 @@
 * Users can view all stamps(vacations/locations) (discover page)
 * Users can view specific vacations with details/filters
 * Users can create stamps(name/location, occupancy, category, user story, price($ $$ $$$), rating)
-* Users can mark stamps as "visited" or "want to visit"
 * Ability to add someone else's stamps to their own "wish" list
+
+## 4. Visit Status
+* Users can mark stamps as visited
+* Users can mark stamps as want to visit
+* Users can mark stamps as will not visit
+* Users can filter by visit status
+
 
 ## 4. Atlas
 * Users can view their stamps that they have visited or want to visit
@@ -22,6 +28,7 @@
 ## 5. Reviews
 * Users can write reviews on other's stamps.
 * Able to give a rating on the location if they have marked the location has visited
+
 
 ## 6. Production README
 * Brief explanation of what the app is and does
