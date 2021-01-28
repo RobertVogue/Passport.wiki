@@ -1,4 +1,4 @@
-Welcome to the The-Good-Place wiki!
+Welcome to Passport wiki!
 
 ## [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
