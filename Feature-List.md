@@ -6,7 +6,8 @@
 ## 2. Login, Sign Up, Logout
 * Users can login, sign up, and logout
 * Users can't use certain features without logging in
-** Creating trees, rating trees, marking trees, having a forest
+* User Features - Creating stamps, rating stamps, marking stamps, having a passport 
+* Users can use a demo login to try the site
 
 ## 3. Stamps
 * Destinations are chosen by the user to be added to their Passport. 
