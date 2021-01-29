@@ -27,8 +27,8 @@
 
 ## 6. Reviews
 * Users can write reviews on other stamps.
-* Review Form (Travelers (allow null), price ($, $$, $$$) (allow null), Scaled Rating (0-100) (not null), User 
-  Story (allow null), URL of a picture (allow null), submit button). 
+* Review Form (Travelers, price ($, $$, $$$), Scaled Rating (0-100), User 
+  Story, URL of a picture, submit button). 
 * Able to give a rating(upvote) on the stamp if they have marked the location as visited
 
 
