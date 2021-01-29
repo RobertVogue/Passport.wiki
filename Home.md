@@ -1,4 +1,4 @@
-Welcome to Passport wiki!
+Welcome to Passport wiki!![](https://i.postimg.cc/MKJm9XKL/Pass-Port-Icon.png)
 
 ## [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
