@@ -1,4 +1,4 @@
-![](https://i.postimg.cc/6pjRxQtt/Pass-Port-Icon.png)
+# ![](https://i.postimg.cc/6pjRxQtt/Pass-Port-Icon.png)
 Welcome to Passport wiki!
 
 ## [Feature List](./feature-list)
