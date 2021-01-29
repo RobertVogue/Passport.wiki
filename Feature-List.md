@@ -16,9 +16,9 @@
 * Stamps will display with a special icon-like book cover, the City/State Name, and it's rating
 
 ## 4. Visit Status
-* Users can mark stamps as visited
-* Users can mark stamps as want to visit
-* Users can mark stamps local
+* Users can mark stamps as 'visited'
+* Users can mark stamps as 'want to visit'
+* Users can mark stamps as 'local'
 * Users can filter by visit status
 
 ## 5. Passport
