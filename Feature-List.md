@@ -18,7 +18,7 @@
 ## 4. Visit Status
 * Users can mark stamps as visited
 * Users can mark stamps as want to visit
-* Users can mark stamps currently visiting 
+* Users can mark stamps local
 * Users can filter by visit status
 
 ## 5. Passport
