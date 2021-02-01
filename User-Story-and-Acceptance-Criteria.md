@@ -31,6 +31,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
   * Then I will be directed to my profile page
 
 ## Logout
+
 As an authorized user, I want to be able to log out of the website by clicking a button in order to end my current session.
 
 ### Questions
@@ -48,6 +49,7 @@ As an authorized user, I want to be able to log out of the website by clicking a
   * Then there will be a login form with an email and password field and a "Login" button to submit the form.
 
 ## Signup
+
 As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access the website.
 
 ### Questions
@@ -83,6 +85,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
   * Then I will still be logged in
 
 ## Demo User
+
 As a first-time user who just wants to demo Passports, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Passports without having to go through the trouble of creating a new account.
 
 ### Questions
@@ -126,6 +129,7 @@ As a user regardless of registered status, I want to be able to access the Nav B
   * Then I can access the same unregistered user navbar features as when I am on the / route homepage
 
 ## See all Stamps on the Profile page
+
 As a logged-in user I want to see my Stamps and other’s Stamps so I can make reviews of the places I’ve been. 
 
 ### Questions
@@ -153,6 +157,7 @@ As a logged-in user I want to see my Stamps and other’s Stamps so I can make r
 
 
 ## Create a Stamp
+
 As a logged in user I want to be able to create new Stamps so that I can log and share my travel experiences.
 
 ### Questions
@@ -182,6 +187,7 @@ As a logged in user I want to be able to create new Stamps so that I can log and
 
 
 ## Edit a Stamp
+
 As a logged in user I want to be able to edit a Stamp that I have previously created so that I can keep the information up to date.
 
 ### Questions
@@ -203,6 +209,7 @@ As a logged in user I want to be able to edit a Stamp that I have previously cre
 
 
 ## Delete a Stamp
+
 As a logged in user, I want to be able to delete Stamps from my passport in order to forget memories I no longer care about. 
 
 ### Questions
@@ -228,14 +235,15 @@ As a logged in user, I want to be able to delete Stamps from my passport in orde
 	
 
 ## Review
+
 As a logged in user, I want to be able to review Stamps I have visited from my own passport or other’s passports. 
 
-###Questions
+### Questions
 * What will happen when the user tries to review a Stamp?
   * The review will be shown below the Stamp in the review section. 
 * Where will the user be able to access the review section?
   * By clicking on the Stamp multiple options will become available, selecting visited from the Stamp status will allow users to post reviews.
-* Will a review be deletable?
+* Will a review be delete-able?
   * Yes, all reviews can be deleted only by the user who created them.
 * Will a review be editable?
   * Yes, all reviews will have an edit button.
@@ -258,6 +266,7 @@ As a logged in user, I want to be able to review Stamps I have visited from my o
   * Then the user will have a maximum amount of words the user can type
 
 ## Stamp Upvote
+
 As a logged in user, I want to be able to upvote reviews I think fall into different categories.
 
 ### Questions
@@ -285,6 +294,7 @@ As a logged in user, I want to be able to upvote reviews I think fall into diffe
 
 
 ## Profile Page
+
 As a logged in user I will be able to view my Stamps, my comments, and Stamps I marked as “want to visit”. I will also have a link to create a new Stamp.
 
 ### Questions
@@ -312,6 +322,7 @@ As a logged in user I will be able to view my Stamps, my comments, and Stamps I 
   * Then they are able to see their passport
 
 ## Home Page
+
 As a user visiting the site, I want to have a generic layout with the ability to navigate the site.
 
 ### Questions
@@ -340,7 +351,7 @@ As a user visiting the site, I want to have a generic layout with the ability to
 
 As a logged-in user I want to be able to select a dropdown so that I can mark a Stamp as "visited", "will visit", or “I’m a local”
 
-Questions
+### Questions
 * Where will the dropdown be available for a user?
   * On the creation page and on the detailed view of Stamp (/Stamps/:id(\\d+))
 * How would the page let the user know a Stamp has been marked as “visited”?
