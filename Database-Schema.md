@@ -111,3 +111,23 @@
 ### Other Details
 * xx
 * xx
+
+***
+
+## Tags
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| name | varchar | Not Null |
+
+### Model Associations:
+* xx
+* xx
+* xx
+* xx
+
+### Other Details
+* xx
+* xx
+
