@@ -1,6 +1,6 @@
 # Database Schema
 
-##Users
+## Users
 
 | Attribute Name | Attribute Type | Constraints
-|-------|-------|-------|
+|---|---|---|
