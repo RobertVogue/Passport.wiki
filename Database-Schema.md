@@ -26,6 +26,8 @@
 | name | varchar | not null, 30 chars or less |
 | user_id | integer | Foreign Key, Not Null |
 | passport_status | string | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
 
 ### Model Associations:
 * `user_id` references `Users` table.
@@ -46,8 +48,11 @@
 | detailed_location | string | Not Null |
 | body | text | Not Null |
 | dates | datetime | Not Null |
+| review | text | Not Null |
 | price | string | Not Null |
 | rating | integer | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
 
 ### Model Associations:
 * `passport_id` references `Passports` table.
@@ -59,62 +64,28 @@
 
 ***
 
-## Reviews
-
-| Attribute Name | Attribute Type | Constraints
-|---|---|---|
-| xx | xx | xx |
-| xx | xx | xx |
-| xx | xx | xx |
-| xx | xx | xx |
-| xx | xx | xx |
-| xx | xx | xx |
-
-### Model Associations:
-* xx
-* xx
-* xx
-* xx
-
-### Other Details
-* xx
-* xx
-
-***
-
 ## Countries
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
-| xx | xx | xx |
-| xx | xx | xx |
+| id | integer | Primary Key, Not Null |
+| name | string | Not Null, Unique |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* xx
-* xx
-* xx
-* xx
-
-### Other Details
-* xx
-* xx
+* Sequelize `hasMany` `Stamps` association.
 
 ***
 
-## Tags
+## Stamp Tags
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
 | name | varchar | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* xx
-* xx
-* xx
-* xx
-
-### Other Details
-* xx
-* xx
-
+* Sequelize `hasMany` `Stamps` association.
