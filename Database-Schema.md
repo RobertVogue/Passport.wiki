@@ -13,8 +13,7 @@
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* User > hasMany Passport references user.id
-[^1]: This is the footnote.
+* User 'hasMany' Passport references user.id
 * xx
 * xx
 * xx
