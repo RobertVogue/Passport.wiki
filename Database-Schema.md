@@ -13,14 +13,8 @@
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* User `hasMany` Passport references user.id
-* xx
-* xx
-* xx
-
-### Other Details
-* xx
-* xx
+* `user_id` references `Users` table.
+* Sequelize `hasMany` `Passport` association.
 
 ***
 
