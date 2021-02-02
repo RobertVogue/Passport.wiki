@@ -88,3 +88,9 @@
 
 ### Model Associations:
 * Sequelize `hasMany` `Stamps` association.
+
+
+***
+
+## Diagram Visual
+![](https://i.postimg.cc/QtR35hq7/Passport-Schema.png)
