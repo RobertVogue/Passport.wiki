@@ -46,10 +46,9 @@
 | tags_id | integer | Foreign Key, Not Null |
 | name | varchar | Not Null, 30 chars or less |
 | detailed_location | string | Not Null |
-| body | text | Not Null |
 | dates | datetime | Not Null |
-| review | text | Not Null |
 | price | string | Not Null |
+| review | text | Not Null |
 | rating | integer | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
