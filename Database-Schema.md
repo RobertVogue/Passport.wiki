@@ -32,10 +32,6 @@
 * Sequelize `hasMany` Stamps association
 * Sequelize `belongsTo` Users association
 
-### Other Details
-* xx
-* xx
-
 ***
 
 ## Stamps
@@ -54,14 +50,12 @@
 | rating | integer | Not Null |
 
 ### Model Associations:
-* xx
-* xx
-* xx
-* xx
-
-### Other Details
-* xx
-* xx
+* `passport_id` references `Passports` table.
+* `countries_id` references `Countries` table.
+* `tags_id` references `Stamps_Tags` table.
+* Sequelize `belongsTo` `Passports` association.
+* Sequelize `belongsTo` `Countries` association. 
+* Sequelize `belongsTo` `Stamps_Tags` association.  
 
 ***
 
