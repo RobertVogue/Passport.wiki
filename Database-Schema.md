@@ -16,7 +16,6 @@
 * Unique index on `[user_name, display_name, email]`
 * Sequelize `hasMany` `Passport` association.
 
-
 ***
 
 ## Passports
@@ -29,10 +28,9 @@
 | passport_status | string | Not Null |
 
 ### Model Associations:
-* xx
-* xx
-* xx
-* xx
+* `user_id` references `Users` table.
+* Sequelize `hasMany` Stamps association
+* Sequelize `belongsTo` Users association
 
 ### Other Details
 * xx
