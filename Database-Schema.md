@@ -13,7 +13,7 @@
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* User 'hasMany' Passport references user.id
+* User `hasMany` Passport references user.id
 * xx
 * xx
 * xx
