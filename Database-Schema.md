@@ -14,6 +14,7 @@
 
 ### Model Associations:
 * User > hasMany Passport references user.id
+[^1]: This is the footnote.
 * xx
 * xx
 * xx
