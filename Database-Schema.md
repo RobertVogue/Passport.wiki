@@ -13,8 +13,9 @@
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
-* `user_id` references `Users` table.
+* Unique index on `[user_name, display_name, email]`
 * Sequelize `hasMany` `Passport` association.
+
 
 ***
 
