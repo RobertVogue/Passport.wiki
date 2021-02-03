@@ -9,7 +9,7 @@
 * User Features - Creating stamps, rating stamps, marking stamps, having a passport 
 * Users can use a demo login to try the site
 
-## 4. Countries
+## 3. Countries
 * Seeded all 195 countries
 * They will be accessible in the create a stamp form
 * Featured Countries will be displayed on the home page 
