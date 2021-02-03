@@ -9,28 +9,29 @@
 * User Features - Creating stamps, rating stamps, marking stamps, having a passport 
 * Users can use a demo login to try the site
 
-## 3. Stamps
-* Destinations are chosen by the user to be added to their Passport. 
-* Creation Form will include 2 searchable dropdowns from the database for the State and it's City as well as a 
-  submit button
-* Stamps will display with a special icon-like book cover, the City/State Name, and it's rating
+## 4. Countries
+* Seeded all 195 countries
+* They will be accessible in the create a stamp form
+* Featured Countries will be displayed on the home page 
 
-## 4. Visit Status
+## 4. Stamps
+* Destinations are chosen by the user to be added to their Passport. 
+* Creation Form will include one searchable dropdown from the database for the country as well as a 
+  submit button
+* Stamps will display with a special icon-like book cover
+* Review Form (price ($, $$, $$$), Rating (0-5),  detailed location, review, submit button). 
+* Assign the visit status then will be added to the correct passport
+
+## 5. Visit Status
 * Users can mark stamps as 'visited'
 * Users can mark stamps as 'want to visit'
 * Users can mark stamps as 'local'
-* Users can filter by visit status
+* Users can filter by visit status via their passports
 
-## 5. Passport
+## 6. Passport
 * Stamps are located and accessed on the user's profile page.
-* Sort by filters(categories, states, etc.)
-
-## 6. Reviews
-* Users can write reviews on other stamps.
-* Review Form (Travelers, price ($, $$, $$$), Scaled Rating (0-100), User 
-  Story, URL of a picture, submit button). 
-* Able to give a rating(upvote) on the stamp if they have marked the location as visited
-
+* Sort by visit status
+* A user will have three passports based on each visit status
 
 ## 7. Production README
 * Brief explanation of what the app is and does
