@@ -7,19 +7,17 @@
 * Users can login, sign up, and logout
 * Users can't use certain features without logging in
 * User Features - Creating stamps, rating stamps, marking stamps, having a passport 
-* Users can use a demo login to try the site
+* Users can use a demo login to try the site as a fully registered user
 
 ## 3. Countries
 * Seeded all 195 countries
-* They will be accessible in the create a stamp form
-* Featured Countries will be displayed on the home page 
+* Countries will be accessible in the create a stamp form
+* Featured countries will be displayed on the home page 
 
 ## 4. Stamps
-* Destinations are chosen by the user to be added to their Passport. 
-* Creation Form will include one searchable dropdown from the database for the country as well as a 
-  submit button
-* Stamps will display with a special icon-like book cover
-* Review Form (price ($, $$, $$$), Rating (0-5),  detailed location, review, submit button). 
+* Destinations/Countries are chosen by the user to be added to one of their three Passports (visited, want to visit, nearby). 
+* Creation Form will include a dropdown from the database for the country, a place to write as well as a submit button
+* Review Form (price ($, $$, $$$), Rating (0-5), detailed location, review, submit button). 
 * Assign the visit status then will be added to the correct passport
 
 ## 5. Visit Status
