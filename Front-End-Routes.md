@@ -1,5 +1,3 @@
-# Front End Routes
-
 * /
 * /users/login
 * /stamps/create
