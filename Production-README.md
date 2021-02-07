@@ -18,12 +18,13 @@ https://github.com/RobertVogue/Passport/wiki
 
 ### Discussion of two features that show off the team's technical abilities
 1. Create a stamp feature
-2. User authentication
+2. Queries
 
 ### Discussion of both challenges faced and the way the team solved them
-Challenges - 
+Challenges
 
 ### Code snippets to highlight the best code
+* Routes logic to get top 3 countries that people want to visit 
 ```js
 router.get('/', csrfProtection, asyncHandler(async (req, res) => {
   const wantToVisit = await topWantToVisit();
@@ -61,4 +62,19 @@ const topNearBy = async () => {
   let countriesArr = Object.entries(countryObj).sort((a, b) => b[1] - a[1]).map(el => el[0])
   return countriesArr.splice(0, 10);
 }
+```
+
+* WHAT DOES THIS CODE DO?
+```js
+RAYMOND, PUT YOUR AWESOME CODE SNIPPET HERE
+```
+
+* WHAT DOES THIS CODE DO?
+```js
+VEER'S CODE
+```
+
+* WHAT DOES THIS CODE DO?
+```js
+BO'S CODE
 ```
