@@ -25,6 +25,13 @@ Challenges -
 
 ### Code snippets to highlight the best code
 ```js
+router.get('/', csrfProtection, asyncHandler(async (req, res) => {
+  const wantToVisit = await topWantToVisit();
+  const visited = await topVisited();
+  const nearby = await topNearBy();
+  res.render('index', { csrfToken: req.csrfToken(), wantToVisit, visited, nearby });
+}));
+
 const topNearBy = async () => {
   const topCountries = await Stamp.findAll({
     where: { rating: 5 },
