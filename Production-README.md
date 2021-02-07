@@ -1,9 +1,6 @@
 ### Brief explanation of what the app is and does
 Passports Global is a web application where users can go to keep track of all of their global travels. 
 
-### How to start a development environment
-
-
 ### Technologies used
 * JavaScript
 * Pug
@@ -21,7 +18,7 @@ https://github.com/RobertVogue/Passport/wiki
 2. Queries
 
 ### Discussion of both challenges faced and the way the team solved them
-Challenges
+Challenges we faced
 
 ### Code snippets to highlight the best code
 * Routes logic to get top 3 countries that people want to visit 
