@@ -14,11 +14,11 @@ https://passport-global.herokuapp.com/
 https://github.com/RobertVogue/Passport/wiki
 
 ### Discussion of two features that show off the team's technical abilities
-1. Create a stamp feature
-2. Queries
+1. The stamp creation feature
+2. Writing complex queries
 
 ### Discussion of both challenges faced and the way the team solved them
-Challenges we faced
+Thankfully we faced very few challenges in our group dynamics. We faced the standard code bugs which we worked together to solve. We had pages break without our understanding why, but we were able to fix or rebuild where necessary. We were able to successfully create complex queries and link them to complex routes. Each challenge we faced, we approached as a group and worked together to solve.
 
 ### Code snippets to highlight the best code
 * Routes logic to get top 3 countries that people want to visit 
@@ -59,19 +59,4 @@ const topNearBy = async () => {
   let countriesArr = Object.entries(countryObj).sort((a, b) => b[1] - a[1]).map(el => el[0])
   return countriesArr.splice(0, 10);
 }
-```
-
-* WHAT DOES THIS CODE DO?
-```js
-RAYMOND, PUT YOUR AWESOME CODE SNIPPET HERE
-```
-
-* WHAT DOES THIS CODE DO?
-```js
-VEER'S CODE
-```
-
-* WHAT DOES THIS CODE DO?
-```js
-BO'S CODE
 ```
