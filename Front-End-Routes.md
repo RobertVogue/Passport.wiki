@@ -1,8 +1,10 @@
 * /
 * /users/login
 * /stamps/create
-* /users/:id (profile page)
+* /countries
+* /countries/:id
+* /users/:id 
 * /users/signup
-* /users/:id/stamps/:id (view stamps page)
+* /stamps/:id 
 * /team
 * /passports
