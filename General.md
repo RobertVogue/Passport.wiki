@@ -1,2 +1,0 @@
-# General Communication
-## Ask Anything
